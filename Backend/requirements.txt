@@ -1,0 +1,22 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+pydantic
+
+# LLM and agent frameworks
+langchain
+langchain-groq
+langgraph
+
+# Search
+tavily-python
+
+# CV file reading
+pypdf
+python-docx
+
+# Vector store for RAG
+langchain-community
+faiss-cpu
+sentence-transformers
