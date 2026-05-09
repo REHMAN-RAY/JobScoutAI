@@ -1,0 +1,10 @@
+# Root-level ignores for monorepo
+.env
+.venv/
+*.pyc
+__pycache__/
+.DS_Store
+node_modules/
+dist/
+.vite/
+*/.env
